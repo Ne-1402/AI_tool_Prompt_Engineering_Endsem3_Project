@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="textiletrack-production" name="1. Production workflow">
+    <mxGraphModel dx="1460" dy="1220" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1460" pageHeight="1220" math="0" shadow="0" background="#FAF8F5">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="TextileTrack · Complaint workflow" style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=34;fontColor=#1E3A8A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="30" width="1070" height="40" />
+        </mxCell>
+        <mxCell id="subtitle" value="From synthetic buyer notes to reviewed category and return counts" style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=19;fontColor=#475569;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="75" width="1070" height="40" />
+        </mxCell>
+        <mxCell id="main-head" value="PRODUCTION WORKFLOW" style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#1E3A8A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="508" y="117" width="420" height="40" />
+        </mxCell>
+        <mxCell id="side-head" value="IF A CHECK FAILS" style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#99520B;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1035" y="117" width="365" height="40" />
+        </mxCell>
+        <mxCell id="example-head" value="C002 WALKTHROUGH" style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#1E3A8A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45" y="117" width="375" height="40" />
+        </mxCell>
+        <mxCell id="example" value="&lt;b&gt;What the note says&lt;/b&gt;&lt;br&gt;The buyer reports vertical tears and says the goods were kept without a return." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#C8D8F5;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45" y="172" width="348" height="98" />
+        </mxCell>
+        <mxCell id="example-out" value="&lt;b&gt;Expected classification&lt;/b&gt;&lt;br&gt;C04 · Fabric damage or weaving defect&lt;br&gt;Return status · no_return" style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#C8D8F5;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45" y="293" width="348" height="95" />
+        </mxCell>
+        <mxCell id="tool-work" value="&lt;b&gt;Manual AI handoff&lt;/b&gt;&lt;br&gt;ChatGPT: send note and prompt together.&lt;br&gt;NotebookLM: add the note as a source and paste the prompt in chat." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45" y="440" width="348" height="125" />
+        </mxCell>
+        <mxCell id="checks" value="&lt;b&gt;Two checks, two roles&lt;/b&gt;&lt;br&gt;TextileTrack checks JSON, IDs, allowed values and exact quotes. A reviewer checks whether the quotes support the category and the outcome." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45" y="600" width="348" height="130" />
+        </mxCell>
+        <mxCell id="safety" value="&lt;b&gt;Safety acknowledgement&lt;/b&gt;&lt;br&gt;For a flagged complaint, acknowledge the safety review before accepting it." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#DEC08B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45" y="801" width="348" height="90" />
+        </mxCell>
+        <mxCell id="prepare" value="&lt;b&gt;1. Prepare input&lt;/b&gt;&lt;br&gt;Recorded evidence → Batch &amp;amp; import&lt;br&gt;Choose complaint IDs and the Extraction prompt." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#1E3A8A;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="500" y="151" width="418" height="65" />
+        </mxCell>
+        <mxCell id="extract" value="&lt;b&gt;2. Extract facts&lt;/b&gt;&lt;br&gt;Send the note and prompt to the tool. Time the reply and paste the complete JSON back." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="500" y="244" width="418" height="70" />
+        </mxCell>
+        <mxCell id="ext-gate" value="&lt;b&gt;Extraction valid?&lt;/b&gt;" style="rhombus;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#99520B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="541" y="339" width="336" height="72" />
+        </mxCell>
+        <mxCell id="fix-ext" value="&lt;b&gt;NO-GO · Fix extraction&lt;/b&gt;&lt;br&gt;Keep the original. Save corrected JSON with a reason and revalidate." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#DEC08B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1034" y="337" width="330" height="76" />
+        </mxCell>
+        <mxCell id="classify" value="&lt;b&gt;3. Classify the complaint&lt;/b&gt;&lt;br&gt;Prepare the next prompt using the saved extraction and original note. Import the classification JSON." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="500" y="441" width="418" height="74" />
+        </mxCell>
+        <mxCell id="cls-gate" value="&lt;b&gt;Classification valid?&lt;/b&gt;" style="rhombus;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#99520B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="541" y="537" width="336" height="72" />
+        </mxCell>
+        <mxCell id="fix-cls" value="&lt;b&gt;NO-GO · Fix classification&lt;/b&gt;&lt;br&gt;Correct missing fields, mismatched IDs or unsupported quotes. Revalidate the revised JSON." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#DEC08B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1034" y="535" width="330" height="76" />
+        </mxCell>
+        <mxCell id="review" value="&lt;b&gt;4. Review the proposed labels&lt;/b&gt;&lt;br&gt;Compare the original note and the proposed labels. Enter initials and acknowledge any safety concerns." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="500" y="641" width="418" height="75" />
+        </mxCell>
+        <mxCell id="human-gate" value="&lt;b&gt;Reviewer accepts?&lt;/b&gt;" style="rhombus;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#99520B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="541" y="741" width="336" height="72" />
+        </mxCell>
+        <mxCell id="hold" value="&lt;b&gt;NO-GO · Hold or reject&lt;/b&gt;&lt;br&gt;Record the decision. The record stays outside accepted totals." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FCEBE8;strokeColor=#D9A59C;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1034" y="739" width="330" height="76" />
+        </mxCell>
+        <mxCell id="dashboard" value="&lt;b&gt;5. Count in Overview&lt;/b&gt;&lt;br&gt;Count each accepted complaint once by category and return status. A reviewed batch can be accepted together." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#E7F4EC;strokeColor=#9EC5AE;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="500" y="844" width="418" height="77" />
+        </mxCell>
+        <mxCell id="export" value="&lt;b&gt;6. Export and verify&lt;/b&gt;&lt;br&gt;Project files → CSV, JSON and backup.&lt;br&gt;Check workbook totals against a native PivotTable." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#1E3A8A;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="500" y="950" width="418" height="71" />
+        </mxCell>
+        <mxCell id="scope" value="&lt;b&gt;Evaluation is separate&lt;/b&gt;&lt;br&gt;See page 2 for matched tool comparison, reliability, and prompt-version tests." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#C8D8F5;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1034" y="934" width="330" height="87" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="prepare" target="extract">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="extract" target="ext-gate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-3" value="Pass" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ext-gate" target="classify">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-4" value="Fail" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#99520B;fontColor=#99520B;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ext-gate" target="fix-ext">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-5" value="Recheck" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#99520B;fontColor=#99520B;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" edge="1" parent="1" source="fix-ext" target="extract">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1400" y="375" />
+              <mxPoint x="1400" y="278" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="classify" target="cls-gate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-7" value="Pass" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="cls-gate" target="review">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-8" value="Fail" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#99520B;fontColor=#99520B;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="cls-gate" target="fix-cls">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-9" value="Recheck" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#99520B;fontColor=#99520B;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" edge="1" parent="1" source="fix-cls" target="classify">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1400" y="573" />
+              <mxPoint x="1400" y="477" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="review" target="human-gate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-11" value="Accept" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#216346;fontColor=#216346;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="human-gate" target="dashboard">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-12" value="Hold / reject" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#9D3434;fontColor=#9D3434;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="human-gate" target="hold">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="dashboard" target="export">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="footer" value="Decision rule · Validation opens review. Acceptance opens reporting." style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=19;fontColor=#1E3A8A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="1091" width="1230" height="40" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="textiletrack-evaluation" name="2. Evaluation and go-no-go">
+    <mxGraphModel dx="1460" dy="1060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1460" pageHeight="1060" math="0" shadow="0" background="#FAF8F5">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="TextileTrack · Evaluation and go/no-go" style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=34;fontColor=#1E3A8A;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="30" width="1300" height="40" />
+        </mxCell>
+        <mxCell id="subtitle" value="Keep experiments separate from accepted production results." style="text;html=1;strokeColor=none;fillColor=none;align=left;whiteSpace=wrap;verticalAlign=middle;fontStyle=1;fontSize=19;fontColor=#475569;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="46" y="76" width="1300" height="40" />
+        </mxCell>
+        <mxCell id="choose" value="&lt;b&gt;Prepare a separate evaluation&lt;/b&gt;&lt;br&gt;Use the fixed source packs and versioned controlled prompt templates." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#1E3A8A;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="480" y="146" width="500" height="72" />
+        </mxCell>
+        <mxCell id="matched" value="&lt;b&gt;Matched tool comparison&lt;/b&gt;&lt;br&gt;Send the same 30 notes and prompt version to ChatGPT and NotebookLM. Record the original replies and elapsed seconds." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="278" width="410" height="113" />
+        </mxCell>
+        <mxCell id="reliability" value="&lt;b&gt;Ten-run reliability&lt;/b&gt;&lt;br&gt;Repeat the same prompt and 12 notes in 10 fresh sessions with one tool. Measure consistency across runs." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="525" y="278" width="410" height="113" />
+        </mxCell>
+        <mxCell id="versions" value="&lt;b&gt;Prompt-version comparisons&lt;/b&gt;&lt;br&gt;Compare v1 → v2 for category definitions and v2 → v3 for return wording. Keep the other conditions matched." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="995" y="278" width="410" height="113" />
+        </mxCell>
+        <mxCell id="evaluate" value="&lt;b&gt;Log and score the experiments&lt;/b&gt;&lt;br&gt;Use the workbook for new evidence. Evaluation displays previously recorded experimental runs." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#EEF3FE;strokeColor=#1E3A8A;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="480" y="457" width="500" height="79" />
+        </mxCell>
+        <mxCell id="go" value="&lt;b&gt;GO · Supervised classroom demo&lt;/b&gt;&lt;br&gt;Demonstrate the steps on synthetic notes. Count records only after validation and human acceptance. Label any example responses as examples." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#E7F4EC;strokeColor=#9EC5AE;strokeWidth=1.5;fontSize=15;fontColor=#216346;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="74" y="640" width="590" height="126" />
+        </mxCell>
+        <mxCell id="nogo" value="&lt;b&gt;NO-GO · Operational use is pending&lt;/b&gt;&lt;br&gt;Establish quality on genuine evidence, check safety handling and privacy, and obtain process sign-off before operational use." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FCEBE8;strokeColor=#D9A59C;strokeWidth=1.5;fontSize=15;fontColor=#9D3434;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="796" y="640" width="590" height="126" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="choose" target="matched">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="730" y="245" />
+              <mxPoint x="260" y="245" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="choose" target="reliability">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="choose" target="versions">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="730" y="245" />
+              <mxPoint x="1200" y="245" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="matched" target="evaluate">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="260" y="426" />
+              <mxPoint x="730" y="426" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="reliability" target="evaluate">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#1E3A8A;fontColor=#1E3A8A;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="versions" target="evaluate">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1200" y="426" />
+              <mxPoint x="730" y="426" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="&lt;b&gt;What go/no-go means in this project&lt;/b&gt;&lt;br&gt;For an individual complaint, validation is a gate into review and reviewer acceptance is the gate into the totals.&lt;br&gt;For deployment, a supervised demonstration can proceed with synthetic notes. Operational approval requires additional evidence." style="rounded=1;arcSize=14;html=1;whiteSpace=wrap;align=left;spacingLeft=17;spacingRight=12;verticalAlign=middle;fillColor=#FFF3DF;strokeColor=#DEC08B;strokeWidth=1.5;fontSize=15;fontColor=#182338;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="74" y="828" width="1312" height="126" />
+        </mxCell>
+        <mxCell id="edge-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#216346;fontColor=#216346;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="evaluate" target="go">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="730" y="585" />
+              <mxPoint x="369" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;jettySize=auto;strokeColor=#9D3434;fontColor=#9D3434;fontSize=13;fontStyle=1;labelBackgroundColor=#FAF8F5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="evaluate" target="nogo">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="730" y="585" />
+              <mxPoint x="1091" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

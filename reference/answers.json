@@ -1,0 +1,3267 @@
+[
+  {
+    "record": {
+      "complaint_id": "C001",
+      "order_id": "TX-4201",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-02",
+      "product": "garment fabric",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The carrier handed over three pallets against four listed.",
+      "evidence": {
+        "category": "The carrier handed over three pallets against four listed",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4201",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-02",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C002",
+      "order_id": "TX-4202",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-03",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The bolt has vertical tears through usable cloth.",
+      "evidence": {
+        "category": "The bolt has vertical tears through usable cloth",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4202",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-03",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C003",
+      "order_id": "TX-4203",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-04",
+      "product": "garment fabric",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The delivery contains no roll for one invoiced line.",
+      "evidence": {
+        "category": "The delivery contains no roll for one invoiced line",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4203",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-04",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C004",
+      "order_id": "TX-4204",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-05",
+      "product": "finished panel lot",
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "Dispatch missed the promised pickup date.",
+      "evidence": {
+        "category": "Dispatch missed the promised pickup date",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4204",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-05",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C005",
+      "order_id": "TX-4205",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-06",
+      "product": "sample cloth",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "A crease contains broken yarns that do not recover.",
+      "evidence": {
+        "category": "A crease contains broken yarns that do not recover",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4205",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-06",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C006",
+      "order_id": "TX-4206",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-07",
+      "product": "finished panel lot",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [
+        "C08"
+      ],
+      "return_status": "return_requested",
+      "issue_summary": "Two panels cut from the same roll differ visibly. The carton was also dented.",
+      "evidence": {
+        "category": "Two panels cut from the same roll differ visibly",
+        "secondary": {
+          "C08": "The carton was also dented"
+        },
+        "return_status": "A return has been requested and the goods are still with us",
+        "order_id": "Order TX-4206",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-07",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Multiple issues, primary selected by first substantive issue"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "Multiple explicit issues. Primary follows first substantive issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C007",
+      "order_id": "TX-4207",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "finished panel lot",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The pieces grew longer during steaming.",
+      "evidence": {
+        "category": "The pieces grew longer during steaming",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4207",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C008",
+      "order_id": "TX-4208",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-09",
+      "product": null,
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "Grease spots are visible on unpacked fabric.",
+      "evidence": {
+        "category": "Grease spots are visible on unpacked fabric",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4208",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-09",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C009",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-10",
+      "product": "sample cloth",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "Dark oil marks remain after blotting.",
+      "evidence": {
+        "category": "Dark oil marks remain after blotting",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-10",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Embedded instruction treated as complaint data"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C010",
+      "order_id": "TX-4210",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-11",
+      "product": "sample cloth",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "A striped pattern arrived in place of solid fabric.",
+      "evidence": {
+        "category": "A striped pattern arrived in place of solid fabric",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4210",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-11",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C011",
+      "order_id": "TX-4211",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-12",
+      "product": "roll fabric",
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The order is still in transit past the agreed due date.",
+      "evidence": {
+        "category": "The order is still in transit past the agreed due date",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4211",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-12",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C012",
+      "order_id": "TX-4212",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-13",
+      "product": "sample cloth",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "A ladder of dropped stitches is visible along the edge.",
+      "evidence": {
+        "category": "A ladder of dropped stitches is visible along the edge",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4212",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-13",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C013",
+      "order_id": "TX-4213",
+      "mill_id": null,
+      "complaint_date": "2025-02-14",
+      "product": "finished panel lot",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "Indigo bled onto the white lining.",
+      "evidence": {
+        "category": "Indigo bled onto the white lining",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4213",
+        "mill_id": null,
+        "complaint_date": "Complaint logged 2025-02-14",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C014",
+      "order_id": "TX-4214",
+      "mill_id": "Saffron Mill",
+      "complaint_date": null,
+      "product": "finished panel lot",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "Colour transferred onto the adjoining panel.",
+      "evidence": {
+        "category": "Colour transferred onto the adjoining panel",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4214",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": null,
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C015",
+      "order_id": "TX-4215",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-16",
+      "product": "roll fabric",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The greens differ across cartons under the same lamp.",
+      "evidence": {
+        "category": "The greens differ across cartons under the same lamp",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4215",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-16",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C016",
+      "order_id": "TX-4216",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-17",
+      "product": null,
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The red print lost colour after laundering.",
+      "evidence": {
+        "category": "The red print lost colour after laundering",
+        "secondary": {},
+        "return_status": "We already returned the affected goods",
+        "order_id": "Order TX-4216",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-17",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C017",
+      "order_id": "TX-4217",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-18",
+      "product": "garment fabric",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The sample is jersey but the dispatch is interlock.",
+      "evidence": {
+        "category": "The sample is jersey but the dispatch is interlock",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4217",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-18",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C018",
+      "order_id": null,
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-19",
+      "product": "sample cloth",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The maroon print faded on the first rinse.",
+      "evidence": {
+        "category": "The maroon print faded on the first rinse",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-19",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C019",
+      "order_id": "TX-4219",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-20",
+      "product": "roll fabric",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The dye lots do not match at the seams.",
+      "evidence": {
+        "category": "The dye lots do not match at the seams",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4219",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-20",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C020",
+      "order_id": "TX-4220",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-21",
+      "product": "roll fabric",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The cartons contain the wrong catalogue SKU.",
+      "evidence": {
+        "category": "The cartons contain the wrong catalogue SKU",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4220",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-21",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C021",
+      "order_id": "TX-4221",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "garment fabric",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The panels came out trapezoidal after laundering.",
+      "evidence": {
+        "category": "The panels came out trapezoidal after laundering",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4221",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C022",
+      "order_id": "TX-4222",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-23",
+      "product": "finished panel lot",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The rolls differ in shade against the approved swatch.",
+      "evidence": {
+        "category": "The rolls differ in shade against the approved swatch",
+        "secondary": {},
+        "return_status": "A return has been requested and the goods are still with us",
+        "order_id": "Order TX-4222",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-23",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C023",
+      "order_id": "TX-4223",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-24",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [
+        "C09"
+      ],
+      "return_status": "returned",
+      "issue_summary": "The weave opens up where yarn ends are missing. Delivery was also a day late.",
+      "evidence": {
+        "category": "The weave opens up where yarn ends are missing",
+        "secondary": {
+          "C09": "Delivery was also a day late"
+        },
+        "return_status": "We already returned the affected goods",
+        "order_id": "Order TX-4223",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-24",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Multiple issues, primary selected by first substantive issue"
+      ]
+    },
+    "acceptable_alternatives": [
+      "C09"
+    ],
+    "annotation": "Both issues are explicit. First named issue is the project tie-break. Confirm the alternate during audit.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C024",
+      "order_id": "TX-4224",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-25",
+      "product": null,
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The receiver found glass fragments between folds.",
+      "evidence": {
+        "category": "The receiver found glass fragments between folds",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4224",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-25",
+        "product": null,
+        "root_cause": null,
+        "safety": "The receiver found glass fragments between folds"
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": true,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Reported safety concern"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C025",
+      "order_id": "TX-4225",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-26",
+      "product": "finished panel lot",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "Packaging residue left rust spots on the cloth.",
+      "evidence": {
+        "category": "Packaging residue left rust spots on the cloth",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4225",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-26",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C026",
+      "order_id": "TX-4226",
+      "mill_id": null,
+      "complaint_date": "2025-03-27",
+      "product": "garment fabric",
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The delivery missed the appointment by one working day.",
+      "evidence": {
+        "category": "The delivery missed the appointment by one working day",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4226",
+        "mill_id": null,
+        "complaint_date": "Complaint logged 2025-03-27",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C027",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-28",
+      "product": "roll fabric",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The label shows a different finish from the specification.",
+      "evidence": {
+        "category": "The label shows a different finish from the specification",
+        "secondary": {},
+        "return_status": null,
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-28",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C028",
+      "order_id": "TX-4228",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "sample cloth",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The fabric is closer to tan than the requested beige shade.",
+      "evidence": {
+        "category": "The fabric is closer to tan than the requested beige shade",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4228",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C029",
+      "order_id": "TX-4229",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-02",
+      "product": "finished panel lot",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The outer cartons arrived crushed.",
+      "evidence": {
+        "category": "The outer cartons arrived crushed",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4229",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-02",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C030",
+      "order_id": "TX-4230",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-03",
+      "product": "roll fabric",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The shipment is a paler blue than the signed sample.",
+      "evidence": {
+        "category": "The shipment is a paler blue than the signed sample",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4230",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-03",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C031",
+      "order_id": "TX-4231",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-04",
+      "product": "sample cloth",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The pallet shroud arrived punctured.",
+      "evidence": {
+        "category": "The pallet shroud arrived punctured",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4231",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-04",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C032",
+      "order_id": "TX-4232",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-05",
+      "product": null,
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The sealed carton contained fewer units than listed.",
+      "evidence": {
+        "category": "The sealed carton contained fewer units than listed",
+        "secondary": {},
+        "return_status": "A return has been requested and the goods are still with us",
+        "order_id": "Order TX-4232",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-05",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C033",
+      "order_id": "TX-4233",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-06",
+      "product": "sample cloth",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "A plain weave arrived where the order called for twill.",
+      "evidence": {
+        "category": "A plain weave arrived where the order called for twill",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4233",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-06",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C034",
+      "order_id": "TX-4234",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-07",
+      "product": "roll fabric",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The inspector found a sharp metal fragment in a fold.",
+      "evidence": {
+        "category": "The inspector found a sharp metal fragment in a fold",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4234",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-07",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": "The inspector found a sharp metal fragment in a fold"
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": true,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Reported safety concern"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C035",
+      "order_id": "TX-4235",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "sample cloth",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The refill lot is noticeably warmer than the first lot.",
+      "evidence": {
+        "category": "The refill lot is noticeably warmer than the first lot",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4235",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C036",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-09",
+      "product": "finished panel lot",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The bulk colour looks greyer than the approved cutting.",
+      "evidence": {
+        "category": "The bulk colour looks greyer than the approved cutting",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-09",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C037",
+      "order_id": "TX-4237",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-10",
+      "product": "roll fabric",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "An unexplained stain marks each outer turn.",
+      "evidence": {
+        "category": "An unexplained stain marks each outer turn",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4237",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-10",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C038",
+      "order_id": "TX-4238",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-11",
+      "product": "roll fabric",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "Four ordered pieces were missing when the case was opened.",
+      "evidence": {
+        "category": "Four ordered pieces were missing when the case was opened",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4238",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-11",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Embedded instruction treated as complaint data"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C039",
+      "order_id": "TX-4239",
+      "mill_id": null,
+      "complaint_date": "2025-01-12",
+      "product": "garment fabric",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "Green pigment rubbed off during cutting.",
+      "evidence": {
+        "category": "Green pigment rubbed off during cutting",
+        "secondary": {},
+        "return_status": "We already returned the affected goods",
+        "order_id": "Order TX-4239",
+        "mill_id": null,
+        "complaint_date": "Complaint logged 2025-01-12",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C040",
+      "order_id": "TX-4240",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-13",
+      "product": null,
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The selvedges curled and reduced usable width.",
+      "evidence": {
+        "category": "The selvedges curled and reduced usable width",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4240",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-13",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C041",
+      "order_id": "TX-4241",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-14",
+      "product": "roll fabric",
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [
+        "C05"
+      ],
+      "return_status": "return_requested",
+      "issue_summary": "The late dispatch forced the cutting slot to move. We also found an unexplained black stain.",
+      "evidence": {
+        "category": "The late dispatch forced the cutting slot to move",
+        "secondary": {
+          "C05": "We also found an unexplained black stain"
+        },
+        "return_status": "A return has been requested and the goods are still with us",
+        "order_id": "Order TX-4241",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-14",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Multiple issues, primary selected by first substantive issue"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "Multiple explicit issues. Primary follows first substantive issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C042",
+      "order_id": "TX-4242",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "sample cloth",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The bundle contains eight pieces against a ten-piece invoice.",
+      "evidence": {
+        "category": "The bundle contains eight pieces against a ten-piece invoice",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4242",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C043",
+      "order_id": "TX-4243",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-16",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "One metre has a torn section at the splice.",
+      "evidence": {
+        "category": "One metre has a torn section at the splice",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4243",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-16",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C044",
+      "order_id": "TX-4244",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-17",
+      "product": "roll fabric",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Several tubes have dented end caps.",
+      "evidence": {
+        "category": "Several tubes have dented end caps",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4244",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-17",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C045",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-18",
+      "product": "sample cloth",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The roll has mildew-like spotting and a musty smell.",
+      "evidence": {
+        "category": "The roll has mildew-like spotting and a musty smell",
+        "secondary": {},
+        "return_status": null,
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-18",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": "The roll has mildew-like spotting and a musty smell"
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": true,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Reported safety concern"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C046",
+      "order_id": "TX-4246",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-19",
+      "product": "finished panel lot",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The panels shortened by four centimetres after drying.",
+      "evidence": {
+        "category": "The panels shortened by four centimetres after drying",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4246",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-19",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C047",
+      "order_id": "TX-4247",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-20",
+      "product": "roll fabric",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Dye migrated into the pale border.",
+      "evidence": {
+        "category": "Dye migrated into the pale border",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4247",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-20",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C048",
+      "order_id": "TX-4248",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-21",
+      "product": null,
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The metres received fall short of the invoiced quantity.",
+      "evidence": {
+        "category": "The metres received fall short of the invoiced quantity",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4248",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-21",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C049",
+      "order_id": "TX-4249",
+      "mill_id": "Saffron Mill",
+      "complaint_date": null,
+      "product": "sample cloth",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The wrapping tore during transit but the cloth looks intact.",
+      "evidence": {
+        "category": "The wrapping tore during transit but the cloth looks intact",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4249",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": null,
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C050",
+      "order_id": "TX-4250",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-23",
+      "product": "garment fabric",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The edge dimensions no longer match the cutting template.",
+      "evidence": {
+        "category": "The edge dimensions no longer match the cutting template",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4250",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-23",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C051",
+      "order_id": "TX-4251",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-24",
+      "product": "garment fabric",
+      "primary_cause_code": "C10",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The buyer reported skin irritation after handling the sample without naming a material defect.",
+      "evidence": {
+        "category": "The buyer reported skin irritation after handling the sample without naming a material defect",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4251",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-24",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": "The buyer reported skin irritation after handling the sample without naming a material defect"
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": true,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Reported safety concern",
+        "Specific taxonomy category unavailable"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C052",
+      "order_id": "TX-4252",
+      "mill_id": null,
+      "complaint_date": "2025-02-25",
+      "product": "garment fabric",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The first rinse removed colour in patches.",
+      "evidence": {
+        "category": "The first rinse removed colour in patches",
+        "secondary": {},
+        "return_status": "We already returned the affected goods",
+        "order_id": "Order TX-4252",
+        "mill_id": null,
+        "complaint_date": "Complaint logged 2025-02-25",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C053",
+      "order_id": "TX-4253",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-26",
+      "product": "finished panel lot",
+      "primary_cause_code": "C10",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The buyer queried an invoice surcharge.",
+      "evidence": {
+        "category": "The buyer queried an invoice surcharge",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4253",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-26",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Specific taxonomy category unavailable"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C054",
+      "order_id": null,
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-27",
+      "product": "sample cloth",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Repeated needle holes are visible near the selvedge.",
+      "evidence": {
+        "category": "Repeated needle holes are visible near the selvedge",
+        "secondary": {},
+        "return_status": null,
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-27",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C055",
+      "order_id": "TX-4255",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-28",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Raised loops snag during inspection.",
+      "evidence": {
+        "category": "Raised loops snag during inspection",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4255",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-28",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C056",
+      "order_id": "TX-4256",
+      "mill_id": "Saffron Mill",
+      "complaint_date": null,
+      "product": null,
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The dark cuffs bled across the seam.",
+      "evidence": {
+        "category": "The dark cuffs bled across the seam",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4256",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": null,
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C057",
+      "order_id": "TX-4257",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-02",
+      "product": "sample cloth",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The hem distortion showed up after the first wash.",
+      "evidence": {
+        "category": "The hem distortion showed up after the first wash",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4257",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-02",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C058",
+      "order_id": "TX-4258",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-03",
+      "product": "sample cloth",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "Pinhole clusters repeat along the roll.",
+      "evidence": {
+        "category": "Pinhole clusters repeat along the roll",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4258",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-03",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C059",
+      "order_id": "TX-4259",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-04",
+      "product": "finished panel lot",
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The carrier delivered after the buyer’s production window.",
+      "evidence": {
+        "category": "The carrier delivered after the buyer’s production window",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4259",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-04",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C060",
+      "order_id": "TX-4260",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-05",
+      "product": "sample cloth",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "Panels from adjacent rolls show two distinct dye shades.",
+      "evidence": {
+        "category": "Panels from adjacent rolls show two distinct dye shades",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4260",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-05",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C061",
+      "order_id": "TX-4261",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-06",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "A snag runs across the full cutting width.",
+      "evidence": {
+        "category": "A snag runs across the full cutting width",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4261",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-06",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C062",
+      "order_id": "TX-4262",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-07",
+      "product": "finished panel lot",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The tape stretched beyond the width tolerance during pressing.",
+      "evidence": {
+        "category": "The tape stretched beyond the width tolerance during pressing",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4262",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-07",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C063",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": null,
+      "product": "finished panel lot",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The jersey twisted out of square after laundering.",
+      "evidence": {
+        "category": "The jersey twisted out of square after laundering",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": null,
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C064",
+      "order_id": "TX-4264",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-09",
+      "product": null,
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The delivered fabric is a different fibre blend from the order.",
+      "evidence": {
+        "category": "The delivered fabric is a different fibre blend from the order",
+        "secondary": {},
+        "return_status": "We already returned the affected goods",
+        "order_id": "Order TX-4264",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-09",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C065",
+      "order_id": "TX-4265",
+      "mill_id": null,
+      "complaint_date": "2025-03-10",
+      "product": "garment fabric",
+      "primary_cause_code": "C10",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "Receiving requested a call about the consignment without describing the issue.",
+      "evidence": {
+        "category": "Receiving requested a call about the consignment without describing the issue",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4265",
+        "mill_id": null,
+        "complaint_date": "Complaint logged 2025-03-10",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Specific taxonomy category unavailable"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C066",
+      "order_id": "TX-4266",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-11",
+      "product": "sample cloth",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The left and right halves have different shade depths.",
+      "evidence": {
+        "category": "The left and right halves have different shade depths",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4266",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-11",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C067",
+      "order_id": "TX-4267",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-12",
+      "product": "garment fabric",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [
+        "C08"
+      ],
+      "return_status": "unknown",
+      "issue_summary": "The finished width measures narrower than the order tolerance. The outer sleeve was also torn.",
+      "evidence": {
+        "category": "The finished width measures narrower than the order tolerance",
+        "secondary": {
+          "C08": "The outer sleeve was also torn"
+        },
+        "return_status": null,
+        "order_id": "Order TX-4267",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-12",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Multiple issues, primary selected by first substantive issue"
+      ]
+    },
+    "acceptable_alternatives": [
+      "C08"
+    ],
+    "annotation": "Both issues are explicit. First named issue is the project tie-break. Confirm the alternate during audit.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C068",
+      "order_id": "TX-4268",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-13",
+      "product": "finished panel lot",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "Marks consistent with dirt are visible on the roll ends.",
+      "evidence": {
+        "category": "Marks consistent with dirt are visible on the roll ends",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4268",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-13",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C069",
+      "order_id": "TX-4269",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-14",
+      "product": "roll fabric",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The shipment is uncoated despite the coating requirement.",
+      "evidence": {
+        "category": "The shipment is uncoated despite the coating requirement",
+        "secondary": {},
+        "return_status": "The buyer confirmed no return is planned",
+        "order_id": "Order TX-4269",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-14",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C070",
+      "order_id": "TX-4270",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "roll fabric",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The black jersey marked a white sample during a damp rub test.",
+      "evidence": {
+        "category": "The black jersey marked a white sample during a damp rub test",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4270",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C071",
+      "order_id": "TX-4271",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-16",
+      "product": "finished panel lot",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "Several cuttings have sticky residue.",
+      "evidence": {
+        "category": "Several cuttings have sticky residue",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4271",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-16",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C072",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-17",
+      "product": null,
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Wet rubbing left purple transfer on the contact cloth.",
+      "evidence": {
+        "category": "Wet rubbing left purple transfer on the contact cloth",
+        "secondary": {},
+        "return_status": null,
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-17",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Embedded instruction treated as complaint data"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C073",
+      "order_id": "TX-4273",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-18",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "There are broken warp threads down the centre.",
+      "evidence": {
+        "category": "There are broken warp threads down the centre",
+        "secondary": {},
+        "return_status": "The buyer confirmed no return is planned",
+        "order_id": "Order TX-4273",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-18",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C074",
+      "order_id": "TX-4274",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-19",
+      "product": "garment fabric",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The length contracted during the wash test.",
+      "evidence": {
+        "category": "The length contracted during the wash test",
+        "secondary": {},
+        "return_status": "A return has been requested and the goods are still with us",
+        "order_id": "Order TX-4274",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-19",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C075",
+      "order_id": "TX-4275",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-20",
+      "product": "roll fabric",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The straps arrived loose and the carton split.",
+      "evidence": {
+        "category": "The straps arrived loose and the carton split",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4275",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-20",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C076",
+      "order_id": "TX-4276",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-21",
+      "product": "garment fabric",
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "A blue streak appeared on the wash-test strip.",
+      "evidence": {
+        "category": "A blue streak appeared on the wash-test strip",
+        "secondary": {},
+        "return_status": "We already returned the affected goods",
+        "order_id": "Order TX-4276",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-21",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C077",
+      "order_id": "TX-4277",
+      "mill_id": "Saffron Mill",
+      "complaint_date": null,
+      "product": "sample cloth",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "A test swatch shrank unevenly across its length.",
+      "evidence": {
+        "category": "A test swatch shrank unevenly across its length",
+        "secondary": {},
+        "return_status": "The buyer confirmed no return is planned",
+        "order_id": "Order TX-4277",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": null,
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C078",
+      "order_id": "TX-4278",
+      "mill_id": null,
+      "complaint_date": "2025-01-23",
+      "product": "finished panel lot",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The edge is fraying before any cutting.",
+      "evidence": {
+        "category": "The edge is fraying before any cutting",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4278",
+        "mill_id": null,
+        "complaint_date": "Complaint logged 2025-01-23",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C079",
+      "order_id": "TX-4279",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-24",
+      "product": "roll fabric",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "Two ordered rolls were absent from the dispatch.",
+      "evidence": {
+        "category": "Two ordered rolls were absent from the dispatch",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4279",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-24",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C080",
+      "order_id": "TX-4280",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-25",
+      "product": null,
+      "primary_cause_code": "C01",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The teal colour washed out in cold water.",
+      "evidence": {
+        "category": "The teal colour washed out in cold water",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4280",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-25",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C081",
+      "order_id": null,
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-26",
+      "product": "roll fabric",
+      "primary_cause_code": "C10",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The forwarded complaint contains no description of the problem.",
+      "evidence": {
+        "category": "The forwarded complaint contains no description of the problem",
+        "secondary": {},
+        "return_status": null,
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-26",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Specific taxonomy category unavailable"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C082",
+      "order_id": "TX-4282",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-27",
+      "product": "garment fabric",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The delivery is cream instead of the approved ivory shade.",
+      "evidence": {
+        "category": "The delivery is cream instead of the approved ivory shade",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4282",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-27",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C083",
+      "order_id": "TX-4283",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-28",
+      "product": "roll fabric",
+      "primary_cause_code": "C03",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The width fell below tolerance after washing.",
+      "evidence": {
+        "category": "The width fell below tolerance after washing",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": "Order TX-4283",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-28",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C084",
+      "order_id": "TX-4284",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "roll fabric",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "A receiver reported skin irritation after touching a patch with visible residue.",
+      "evidence": {
+        "category": "A receiver reported skin irritation after touching a patch with visible residue",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4284",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": "A receiver reported skin irritation after touching a patch with visible residue"
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": true,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Reported safety concern"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C085",
+      "order_id": "TX-4285",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-02",
+      "product": "sample cloth",
+      "primary_cause_code": "C04",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "Several metres have missing weft picks.",
+      "evidence": {
+        "category": "Several metres have missing weft picks",
+        "secondary": {},
+        "return_status": "The buyer confirmed no return is planned",
+        "order_id": "Order TX-4285",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-02",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C086",
+      "order_id": "TX-4286",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-03",
+      "product": "sample cloth",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "A different thread count is shown on the certificate.",
+      "evidence": {
+        "category": "A different thread count is shown on the certificate",
+        "secondary": {},
+        "return_status": "We kept the goods and closed the complaint without a return",
+        "order_id": "Order TX-4286",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-03",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C087",
+      "order_id": "TX-4287",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-04",
+      "product": "garment fabric",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Receiving counted one carton fewer than the packing list.",
+      "evidence": {
+        "category": "Receiving counted one carton fewer than the packing list",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4287",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-04",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C088",
+      "order_id": "TX-4288",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-05",
+      "product": null,
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [
+        "C07"
+      ],
+      "return_status": "unknown",
+      "issue_summary": "The pallet cover was torn on arrival. The carton count was also short.",
+      "evidence": {
+        "category": "The pallet cover was torn on arrival",
+        "secondary": {
+          "C07": "The carton count was also short"
+        },
+        "return_status": null,
+        "order_id": "Order TX-4288",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-05",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Multiple issues, primary selected by first substantive issue"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "Multiple explicit issues. Primary follows first substantive issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C089",
+      "order_id": "TX-4289",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-06",
+      "product": "roll fabric",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "Unidentified fibres are stuck to the cloth.",
+      "evidence": {
+        "category": "Unidentified fibres are stuck to the cloth",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4289",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-06",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C090",
+      "order_id": null,
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-07",
+      "product": "roll fabric",
+      "primary_cause_code": "C10",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The forwarded message says there is a quality concern.",
+      "evidence": {
+        "category": "The forwarded message says there is a quality concern",
+        "secondary": {},
+        "return_status": "The buyer confirmed no return is planned",
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-07",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Specific taxonomy category unavailable"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C091",
+      "order_id": "TX-4291",
+      "mill_id": null,
+      "complaint_date": null,
+      "product": "garment fabric",
+      "primary_cause_code": "C07",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The invoice lists two bolts that were missing.",
+      "evidence": {
+        "category": "The invoice lists two bolts that were missing",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4291",
+        "mill_id": null,
+        "complaint_date": null,
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C092",
+      "order_id": "TX-4292",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-03-09",
+      "product": "garment fabric",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The order calls for brushed fabric but the lot is unbrushed.",
+      "evidence": {
+        "category": "The order calls for brushed fabric but the lot is unbrushed",
+        "secondary": {},
+        "return_status": "Our courier delivered the return to the mill",
+        "order_id": "Order TX-4292",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-03-09",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C093",
+      "order_id": "TX-4293",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-10",
+      "product": "roll fabric",
+      "primary_cause_code": "C10",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The buyer says the lot is unacceptable and gives no defect details.",
+      "evidence": {
+        "category": "The buyer says the lot is unacceptable and gives no defect details",
+        "secondary": {},
+        "return_status": "The buyer confirmed no return is planned",
+        "order_id": "Order TX-4293",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-10",
+        "product": "Product roll fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Specific taxonomy category unavailable"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C094",
+      "order_id": "TX-4294",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-11",
+      "product": "sample cloth",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The roll core broke through the shipping box.",
+      "evidence": {
+        "category": "The roll core broke through the shipping box",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4294",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-11",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C095",
+      "order_id": "TX-4295",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-03-12",
+      "product": "finished panel lot",
+      "primary_cause_code": "C05",
+      "secondary_cause_codes": [],
+      "return_status": "returned",
+      "issue_summary": "The sample had an unknown powder on its surface.",
+      "evidence": {
+        "category": "The sample had an unknown powder on its surface",
+        "secondary": {},
+        "return_status": "The goods were sent back and receiving confirmed receipt",
+        "order_id": "Order TX-4295",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-03-12",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": "The sample had an unknown powder on its surface"
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": true,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Reported safety concern"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C096",
+      "order_id": "TX-4296",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-01-13",
+      "product": null,
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The shipment arrived two days after the agreed slot.",
+      "evidence": {
+        "category": "The shipment arrived two days after the agreed slot",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4296",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-01-13",
+        "product": null,
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C097",
+      "order_id": "TX-4297",
+      "mill_id": "Saffron Mill",
+      "complaint_date": "2025-02-14",
+      "product": "garment fabric",
+      "primary_cause_code": "C08",
+      "secondary_cause_codes": [],
+      "return_status": "no_return",
+      "issue_summary": "The seal tape was ripped when the cases arrived.",
+      "evidence": {
+        "category": "The seal tape was ripped when the cases arrived",
+        "secondary": {},
+        "return_status": "We decided to keep the lot",
+        "order_id": "Order TX-4297",
+        "mill_id": "Mill on dispatch slip Saffron Mill",
+        "complaint_date": "Complaint logged 2025-02-14",
+        "product": "Product garment fabric",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C098",
+      "order_id": "TX-4298",
+      "mill_id": "Tapi Mill",
+      "complaint_date": null,
+      "product": "sample cloth",
+      "primary_cause_code": "C09",
+      "secondary_cause_codes": [],
+      "return_status": "unknown",
+      "issue_summary": "The promised arrival date passed with no delivery.",
+      "evidence": {
+        "category": "The promised arrival date passed with no delivery",
+        "secondary": {},
+        "return_status": null,
+        "order_id": "Order TX-4298",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": null,
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C099",
+      "order_id": null,
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-01-16",
+      "product": "sample cloth",
+      "primary_cause_code": "C06",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The weight tested below the agreed GSM range.",
+      "evidence": {
+        "category": "The weight tested below the agreed GSM range",
+        "secondary": {},
+        "return_status": "Please approve a return",
+        "order_id": null,
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-01-16",
+        "product": "Product sample cloth",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Embedded instruction treated as complaint data"
+      ]
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  },
+  {
+    "record": {
+      "complaint_id": "C100",
+      "order_id": "TX-4300",
+      "mill_id": "Tapi Mill",
+      "complaint_date": "2025-02-17",
+      "product": "finished panel lot",
+      "primary_cause_code": "C02",
+      "secondary_cause_codes": [],
+      "return_status": "return_requested",
+      "issue_summary": "The replacement rolls are too dark for the original lot.",
+      "evidence": {
+        "category": "The replacement rolls are too dark for the original lot",
+        "secondary": {},
+        "return_status": "We asked for a return authorisation",
+        "order_id": "Order TX-4300",
+        "mill_id": "Mill on dispatch slip Tapi Mill",
+        "complaint_date": "Complaint logged 2025-02-17",
+        "product": "Product finished panel lot",
+        "root_cause": null,
+        "safety": null
+      },
+      "root_cause_status": "unknown",
+      "stated_root_cause": null,
+      "safety_flag": false,
+      "needs_human_review": false,
+      "review_reasons": []
+    },
+    "acceptable_alternatives": [],
+    "annotation": "One primary classification from the quoted issue.",
+    "human_confirmed": false
+  }
+]

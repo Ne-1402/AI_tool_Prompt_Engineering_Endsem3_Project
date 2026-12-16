@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TextileTrack · Complaint workbench</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.mjs?v=8"></script>
+</head>
+<body>
+<a class="skip" href="#dashboard">Skip to workspace</a>
+<aside class="sidebar">
+  <a class="brand" href="#dashboard"><span class="mark" aria-hidden="true">T</span><span>TextileTrack<small>Complaint workbench</small></span></a>
+  <nav aria-label="Workspace">
+    <a href="#dashboard" data-route="dashboard">Overview</a>
+    <a href="#dataset" data-route="dataset">Complaint library</a>
+    <a href="#batch" data-route="batch">Batch &amp; import</a>
+    <a href="#review" data-route="review">Review queue</a>
+    <a href="#evaluation" data-route="evaluation">Evaluation</a>
+    <a href="#project" data-route="project">Project files</a>
+  </nav>
+  <div class="side-foot">Case study 134 · Variant D<br>Manual AI workflow</div>
+</aside>
+<main id="workspace">
+<header class="top"><div id="mode-label" class="pill">Loading workspace</div><button id="mode" class="secondary" disabled>Switch workspace</button></header>
+<p id="storage-note" class="muted" hidden>Standalone build. Download project backups before moving or replacing this HTML file.</p>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="dashboard" class="page">
+  <div class="intro"><p class="eyebrow">Manufacturing &amp; quality</p><h1>Complaint overview</h1><p>Which complaint types appear most often among confirmed returns?</p><a class="button" href="#batch">Build a batch <span aria-hidden="true">→</span></a></div>
+  <div class="section-head"><h2>Processing status</h2><label>Mill <select id="mill"><option value="">All mills</option><option>Tapi Mill</option><option>Saffron Mill</option><option value="unknown">Unspecified</option></select></label></div>
+  <div id="metrics" class="metrics"></div>
+  <div id="overview-actions" class="actions" hidden></div>
+  <article class="panel"><h2>Return outcomes by category</h2><p id="rank-note" class="muted"></p><div id="rank"></div><p class="muted">Primary categories are counted once per accepted complaint. Secondary issues are counted separately. These figures describe the synthetic sample. They establish neither causal effects nor company-wide rates.</p></article>
+</section>
+<section id="dataset" class="page" hidden>
+  <h1>Complaint library</h1><p>100 synthetic notes. The case scenario describes about 250 complaints per month.</p>
+  <div class="panel"><div class="fields"><label>Search notes or IDs <input type="search" id="search"></label><label>Selection <select id="subset"><option value="all">All notes</option><option value="audit">Fixed audit (30)</option><option value="reliability">Reliability (12)</option></select></label><label>Source mill <select id="dataset-mill"><option value="">All mills</option><option>Tapi Mill</option><option>Saffron Mill</option><option value="unknown">Unspecified</option></select></label></div><p id="source-count"></p><div id="notes"></div></div>
+</section>
+<section id="batch" class="page" hidden>
+  <h1>Batch &amp; import</h1><p>Build a source pack, run the prompt in your chosen tool, then import the original response.</p>
+  <form id="batch-form" class="panel">
+    <h2>Prepare production batch</h2>
+    <div class="fields">
+      <label>Stage<select name="stage"><option value="extraction">Extraction</option><option value="classification">Classification</option><option value="controlled">Controlled extraction + classification</option><option value="repair">Repair selected run</option></select></label>
+      <label>Prompt version<select name="version"><option>v1</option><option>v2</option><option selected>v3</option></select></label>
+      <label>Complaint IDs<input name="ids" value="C001, C002, C003, C004, C005, C006, C007, C008, C009, C010" required></label>
+    </div>
+    <p class="muted">For repair, first open a run in Review queue.</p>
+    <p id="stage-help" class="muted" hidden></p>
+    <p id="prepare-error" class="status bad" role="alert" hidden></p>
+    <button>Prepare batch</button>
+  </form>
+  <article id="prepared" class="panel" hidden>
+    <h2 id="batch-title"></h2><p id="batch-detail"></p>
+    <p id="batch-settings-warning" class="status" role="status" hidden>Settings above changed. Click Prepare batch to apply them. The prompt, source notes, and response box still use the batch named here.</p>
+    <div id="import-guide" class="actions" hidden>
+      <button type="button" id="continue-to-import"></button>
+      <span id="import-help" class="muted"></span>
+    </div>
+    <div class="fields split"><label>Prompt<textarea id="prompt-text" rows="9" readonly></textarea></label><label>Source notes<textarea id="source-text" rows="9" readonly></textarea></label></div>
+    <div class="actions"><button id="copy-prompt">Copy prompt</button><button id="copy-source">Copy source</button><button class="secondary" id="save-text">Download plain text</button></div>
+    <p><strong>ChatGPT:</strong> Paste the source notes and prompt into one chat message. <strong>NotebookLM:</strong> Add the notes as a text source, then paste the prompt into the notebook chat.</p>
+    <div class="actions"><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT ↗</a><a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer">Open NotebookLM ↗</a></div>
+  </article>
+  <form id="import-form" class="panel" hidden>
+    <h2>Record external response</h2>
+    <label>Original response<textarea name="raw" rows="9" placeholder="Paste the complete reply from ChatGPT or NotebookLM here" required></textarea></label>
+    <label>Load a response file<input id="response-file" type="file" accept=".json,.txt"></label>
+    <div class="fields">
+      <label>Tool<select name="tool"><option>ChatGPT</option><option>NotebookLM</option></select></label>
+      <label>Visible model<input name="model" placeholder="not exposed"></label>
+      <label>Run date<input type="date" name="date" required></label>
+      <label>Elapsed seconds<input name="seconds" type="number" min="0" step="0.01" required></label>
+      <label>Session reference<input name="session" placeholder="e.g. reliability attempt 01" required></label>
+      <label>Settings and context<input name="settings" placeholder="Record visible settings or not exposed"></label>
+      <label>Copy or export friction<input name="friction"></label>
+    </div>
+    <button>Save run and validate</button>
+  </form>
+</section>
+<section id="review" class="page" hidden>
+  <h1>Review queue</h1><p>Compare each extracted claim with its source before choosing a version for reporting.</p>
+  <article class="panel"><label>Recorded run<select id="run-picker"></select></label><div id="run"></div></article>
+</section>
+<section id="evaluation" class="page" hidden>
+  <h1>Evaluation</h1><p>Scores use the original response and human-confirmed labels. Workbook capture sheets track claim-level findings, timings and friction.</p>
+  <article class="panel" id="eval-runs"></article>
+  <article class="panel" id="eval-reliability"></article>
+  <article class="panel"><h2>Confirm a reference label</h2><p>Use the source note and local draft annotation side by side. Confirm or edit the labels after reading both.</p><form id="confirm-form"></form></article>
+</section>
+<section id="project" class="page" hidden>
+  <h1>Project files</h1><p>Back up the workspace before switching browsers or clearing local storage.</p>
+  <article class="panel"><h2>Backup &amp; exports</h2><div class="actions"><button id="backup">Download project JSON</button><button id="export-csv">Export accepted records · CSV</button><button id="export-reports">Export accepted reports · JSON</button><button id="eval-csv">Export evaluation runs · CSV</button></div>
+  <label>Restore backup for this workspace<input type="file" id="restore" accept=".json"></label><button class="danger" id="reset">Reset this workspace</button></article>
+  <article class="panel"><h2>Submission checklist</h2><div id="checklist"></div><p><a href="../README.md" data-project-file>Setup and walkthrough</a> · <a href="../docs/evaluation.md" data-project-file>Experiment protocol</a> · <a href="../exports/TextileTrack-draft.pdf" data-project-file>Draft report PDF</a></p></article>
+</section>
+<noscript>Enable JavaScript to use the local workbench.</noscript>
+</main>
+</body>
+</html>

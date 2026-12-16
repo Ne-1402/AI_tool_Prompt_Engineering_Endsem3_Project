@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "categories": {
+    "C01": ["Colour fading or bleeding", "Loss or transfer of colour after handling, washing or rubbing. Exclude initial shade mismatch. Example: blue dye marks a white panel."],
+    "C02": ["Shade mismatch", "Delivered hue or depth differs from a swatch or adjacent lot before use. Exclude colour lost after washing. Example: refill rolls are warmer than the approved lot."],
+    "C03": ["Shrinkage or dimensional issue", "Width, length or shape outside tolerance or changed after processing. Exclude wrong material composition. Example: panels shorten on washing."],
+    "C04": ["Fabric damage or weaving defect", "Structural damage to cloth, dropped stitches, holes, broken yarns or tears. Exclude damage only to wrapping. Example: missing weft picks."],
+    "C05": ["Stains or contamination", "Marks, residue or foreign material reported on fabric. Exclude colour transfer due to dye bleeding. Example: oil marks on unpacked material."],
+    "C06": ["Incorrect product or specification", "Wrong SKU, composition, finish, pattern, construction or agreed weight. Exclude shade, dimension and unit-count defects covered elsewhere. Example: plain weave instead of twill."],
+    "C07": ["Quantity shortage", "Received units or total ordered length are missing. Exclude width, shrinkage or dispute about a confirmed delayed whole shipment. Example: eight of ten pieces received."],
+    "C08": ["Packaging damage", "Physical damage to packaging itself. Record cloth damage separately when stated. Example: crushed outer carton."],
+    "C09": ["Delivery delay", "Stated lateness relative to an agreement or promised window. Exclude a date alone. Example: shipment arrived after its agreed slot."],
+    "C10": ["Other or insufficient information", "An issue outside the list or no substantive category evidence. Record the available wording and flag for review. Example: 'Please call about this lot.'"]
+  },
+  "tie_break": "Prefer the issue explicitly linked to the buyer's decision or main complaint. When no priority is stated, select the first substantive issue in source order. Record other supported codes once as secondary and flag ambiguity. Do not infer a manufacturing root cause from any code."
+}

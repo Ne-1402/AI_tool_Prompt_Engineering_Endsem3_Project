@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "taxonomy_version",
+    "batch_id",
+    "records",
+    "management_summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "taxonomy_version": {
+      "const": "1.0"
+    },
+    "batch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "complaint_id",
+          "primary_cause_code",
+          "return_status",
+          "issue_summary",
+          "follow_up"
+        ],
+        "properties": {
+          "complaint_id": {
+            "type": "string",
+            "pattern": "^C[0-9]{3}$"
+          },
+          "primary_cause_code": {
+            "enum": [
+              "C01",
+              "C02",
+              "C03",
+              "C04",
+              "C05",
+              "C06",
+              "C07",
+              "C08",
+              "C09",
+              "C10"
+            ]
+          },
+          "return_status": {
+            "enum": [
+              "returned",
+              "return_requested",
+              "no_return",
+              "unknown"
+            ]
+          },
+          "issue_summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "follow_up": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "management_summary": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

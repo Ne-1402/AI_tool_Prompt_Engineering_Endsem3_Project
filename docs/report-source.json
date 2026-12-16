@@ -1,0 +1,22 @@
+{
+  "title": "TextileTrack",
+  "subtitle": "Incident and complaint root-cause summariser",
+  "design": [
+    ["Business question", "Which complaint types appear most often among confirmed returns? The setting is a Surat textile manufacturer with two fictional mills and a scenario volume of about 250 complaints per month. The experiment uses 100 reproducible synthetic notes. Its results describe that sample."],
+    ["Design decisions", "The localhost workbench uses manual copy and paste with ChatGPT and NotebookLM. Prompts use a shared contract and a fixed ten-category taxonomy. Raw notes and draft reference annotations are stored separately. Root-cause status stays unknown unless the note explicitly gives a stated cause or a hypothesis."],
+    ["Four-stage method", "Prepare 100 source notes. Extract and classify with source quotations. Validate, review, select one accepted version per ID, then count deterministically. Draft and review structured reports using the accepted records and figures."],
+    ["Validation and review", "Validate schema, expected IDs, batch version and exact source excerpts. A reviewer checks whether the evidence supports each substantive claim and explicitly acknowledges safety issues. Preserve the raw response and any corrected versions."]
+  ],
+  "methods": [
+    ["Case audit", "Review the same 30 notes on both tools. Confirm draft labels against source first. Score claims using Correct, Partly correct, Wrong or Unverifiable. Report category and return-status matches with scored denominators and missing outputs."],
+    ["Repeated runs", "Run the same controlled prompt on the fixed 12-note batch in ten fresh sessions. Compare original-run validation, matches to confirmed reference labels, pairwise category and return-status agreement, and unsupported claims. Agreement measures consistency."],
+    ["Tool and time comparisons", "Keep source text, order, rubric and prompt version matched. Record tool differences in source handling, friction, speed and availability. Compare complete manual labour against preparation, prompting, verification, correction and reporting on the same scope."],
+    ["Prompt improvements", "v1 to v2 changes category-definition detail. v2 to v3 changes wording on requests versus completed returns. Compare each pair under matched conditions. Keep the examples, input and output contract fixed."]
+  ],
+  "limitations": [
+    ["Return denominators", "Use completed returns divided by all accepted complaints in each category. Also show completed returns divided by returned plus no-return cases where useful. Show requested and unknown separately. Unknown outcomes can distort comparisons."],
+    ["Scope and consent", "Synthetic data cannot estimate real return rates, establish manufacturing causes or test representativeness. Keep records anonymised. Route reported safety issues to an authorised reviewer. Keep external source packs free of the answer key."],
+    ["Provisional decision", "Use for a supervised classroom demonstration. Operational deployment remains pending repeatability, accuracy, safety handling, privacy and process sign-off. A human owns any decision that affects a buyer or product."],
+    ["AI-use disclosure", "Codex assisted with the software, synthetic dataset, draft annotations, prompts, tests and this draft. Actual external ChatGPT and NotebookLM sessions, source confirmation, semantic scoring and any approval must be recorded by the student."]
+  ]
+}

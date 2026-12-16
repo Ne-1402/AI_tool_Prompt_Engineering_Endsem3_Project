@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "taxonomy_version",
+    "batch_id",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "taxonomy_version": {
+      "const": "1.0"
+    },
+    "batch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "complaint_id",
+          "order_id",
+          "mill_id",
+          "complaint_date",
+          "product",
+          "issue_summary",
+          "root_cause_status",
+          "stated_root_cause",
+          "safety_flag",
+          "needs_human_review",
+          "review_reasons",
+          "evidence"
+        ],
+        "properties": {
+          "complaint_id": {
+            "type": "string",
+            "pattern": "^C[0-9]{3}$"
+          },
+          "order_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "mill_id": {
+            "enum": [
+              null,
+              "Tapi Mill",
+              "Saffron Mill"
+            ]
+          },
+          "complaint_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "product": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "issue_summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "root_cause_status": {
+            "enum": [
+              "unknown",
+              "hypothesis",
+              "stated"
+            ]
+          },
+          "stated_root_cause": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "safety_flag": {
+            "type": "boolean"
+          },
+          "needs_human_review": {
+            "type": "boolean"
+          },
+          "review_reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "issue",
+              "return_status",
+              "order_id",
+              "mill_id",
+              "complaint_date",
+              "product",
+              "root_cause",
+              "safety"
+            ],
+            "properties": {
+              "issue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "return_status": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "order_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "mill_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "complaint_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "product": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "root_cause": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "safety": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "additionalProperties": false
+}

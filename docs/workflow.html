@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TextileTrack workflow</title>
+<style>
+:root{color-scheme:light;--ink:#14171a;--navy:#1e3a8a;--paper:#faf8f5;--line:#d3d7df}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;margin:36px auto 60px;max-width:840px;padding:0 20px}
+h1{font:clamp(34px,6vw,52px) Georgia,serif;color:var(--navy);margin:0 0 12px}h2{font-size:20px;margin:0;color:var(--navy)}
+header{margin-bottom:24px}.step{border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:8px;background:white;padding:15px 20px;break-inside:avoid}
+p{margin:7px 0}.arrow{text-align:center;color:var(--navy);font-size:23px;margin:0}.gate{color:#81410c}.evaluation{margin-top:27px;border-left-color:#9a510f}
+a{color:var(--navy)}@media print{body{margin:0}.step{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>TextileTrack workflow</h1><p>Follow one complaint from the original note to the accepted category and return counts.</p></header>
+<section class="step"><h2>1. Prepare the source</h2><p>In <strong>Recorded evidence → Batch &amp; import</strong>, choose Extraction, a prompt version and complaint IDs. Click <strong>Prepare batch</strong>.</p><p>In ChatGPT, send the source and prompt in one message. In NotebookLM, add the notes as a text source and send the prompt in chat.</p></section>
+<p class="arrow" aria-hidden="true">↓</p>
+<section class="step"><h2>2. Extract the facts</h2><p>Measure elapsed seconds from <strong>Send</strong> until the reply finishes. Back in TextileTrack, click <strong>Paste tool response</strong>, enter the run details and save.</p><p class="gate">If validation fails, keep the original reply and save a corrected JSON version with a reason.</p></section>
+<p class="arrow" aria-hidden="true">↓</p>
+<section class="step"><h2>3. Classify the complaint</h2><p>Click <strong>Prepare classification for this batch</strong>. Send the new prompt, which includes the validated extraction, with the original source. Import and validate the classification reply.</p><p>For C002, the expected labels are C04, fabric damage, and <code>no_return</code>.</p></section>
+<p class="arrow" aria-hidden="true">↓</p>
+<section class="step"><h2>4. Review and accept</h2><p>Compare the source and claims in <strong>Review queue</strong>. Acknowledge flagged safety concerns. Accept an individual version or use <strong>Review batch → Accept reviewed batch</strong> after checking each case.</p><p class="gate">Use Keep in review or Reject for records that need more work.</p></section>
+<p class="arrow" aria-hidden="true">↓</p>
+<section class="step"><h2>5. Show the counts and export</h2><p>Open <strong>Overview</strong> to show the accepted category and return counts. Open <strong>Project files</strong> to export structured reports, CSV and a project backup.</p><p>For the submission cross-check, compare the workbook summary with a native PivotTable built from accepted records.</p></section>
+<section class="step evaluation"><h2>Separate evaluation branch</h2><p>For coursework experiments, use the fixed source packs and controlled prompt templates. Record new experiments in the workbook. Evaluation shows experimental runs already recorded in a project backup.</p></section>
+<p><a href="workflow.md">Detailed walkthrough</a> · <a href="workflow.mmd">Editable Mermaid source</a></p>
+</main>
+</body>
+</html>

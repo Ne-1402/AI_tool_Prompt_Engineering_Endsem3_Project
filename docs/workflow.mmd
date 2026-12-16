@@ -1,0 +1,27 @@
+flowchart TD
+    S([Open Recorded evidence]) --> A[Choose IDs and Prepare Extraction batch]
+    A --> B[Send original notes and Extraction prompt to an AI tool]
+    B --> C[Paste complete reply, log run details, and validate]
+    C --> D{Extraction passes?}
+    D -- No --> X[Keep original reply and record corrected JSON]
+    X --> C
+    D -- Yes --> E[Prepare Classification using validated extraction]
+    E --> F[Send new prompt and original notes to the AI tool]
+    F --> G[Paste complete reply, log run details, and validate]
+    G --> H{Classification passes?}
+    H -- No --> Y[Keep original reply and record corrected JSON]
+    Y --> G
+    H -- Yes --> I[Review source and classification side by side]
+    I --> J{Safety concern or warning?}
+    J -- Yes --> K[Acknowledge additional safety review]
+    J -- No --> L{Accept this version?}
+    K --> L
+    L -- Keep in review or reject --> P[Save the decision]
+    L -- Yes --> M[Accept individual record or reviewed batch]
+    M --> N[Overview counts accepted categories and outcomes]
+    N --> O[Project files exports records, reports, and backup]
+    O --> Q[Cross-check workbook totals with a native pivot]
+
+    A -. Separate evaluation protocol .-> R[Use the fixed source pack and controlled prompt template]
+    R --> T[Run matched tools, reliability, or prompt version tests]
+    T --> U[Keep original replies and record new results in the workbook]

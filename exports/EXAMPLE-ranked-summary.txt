@@ -1,0 +1,15 @@
+TEXTILETRACK · SYNTHETIC DEMONSTRATION
+This ranked example uses draft reference annotations. It represents no external AI run.
+Accepted example records: 20 of 100 synthetic complaints
+
+Ordered by confirmed returns, then frequency, then cause code.
+C05 Stains or contamination | 1 returned / 5 accepted (20.0%) | 2 requested | 2 unknown
+C01 Colour fading or bleeding | 1 returned / 2 accepted (50.0%) | 0 requested | 0 unknown
+C04 Fabric damage or weaving defect | 1 returned / 2 accepted (50.0%) | 0 requested | 0 unknown
+C07 Quantity shortage | 1 returned / 2 accepted (50.0%) | 1 requested | 0 unknown
+C06 Incorrect product or specification | 1 returned / 1 accepted (100.0%) | 0 requested | 0 unknown
+C08 Packaging damage | 1 returned / 1 accepted (100.0%) | 0 requested | 0 unknown
+C02 Shade mismatch | 0 returned / 3 accepted (0.0%) | 1 requested | 1 unknown
+C03 Shrinkage or dimensional issue | 0 returned / 2 accepted (0.0%) | 0 requested | 1 unknown
+C09 Delivery delay | 0 returned / 2 accepted (0.0%) | 1 requested | 0 unknown
+C10 Other or insufficient information | 0 returned / 0 accepted (n.a.) | 0 requested | 0 unknown

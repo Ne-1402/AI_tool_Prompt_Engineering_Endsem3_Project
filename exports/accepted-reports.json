@@ -1,0 +1,146 @@
+{
+  "example": false,
+  "statistics": {
+    "total": 0,
+    "missing": {
+      "order_id": 0,
+      "mill_id": 0,
+      "complaint_date": 0,
+      "product": 0
+    },
+    "table": [
+      {
+        "code": "C01",
+        "label": "Colour fading or bleeding",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C02",
+        "label": "Shade mismatch",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C03",
+        "label": "Shrinkage or dimensional issue",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C04",
+        "label": "Fabric damage or weaving defect",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C05",
+        "label": "Stains or contamination",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C06",
+        "label": "Incorrect product or specification",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C07",
+        "label": "Quantity shortage",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C08",
+        "label": "Packaging damage",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C09",
+        "label": "Delivery delay",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      },
+      {
+        "code": "C10",
+        "label": "Other or insufficient information",
+        "count": 0,
+        "returned": 0,
+        "return_requested": 0,
+        "no_return": 0,
+        "unknown": 0,
+        "secondary": 0,
+        "share": null,
+        "knownDenominator": 0,
+        "knownShare": null
+      }
+    ]
+  },
+  "reports": [],
+  "approved_external_prose": []
+}
